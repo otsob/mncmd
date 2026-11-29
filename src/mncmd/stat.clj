@@ -17,7 +17,7 @@
 
 (defn- key-sig->str [key-sig]
   (when key-sig
-    (str (str "Flats: " (.getFlats key-sig)) (str " Sharps: " (.getSharps key-sig)))))
+    (str "Flats: " (.getFlats key-sig) " Sharps: " (.getSharps key-sig))))
 
 (defn- time-sig->str [time-sig]
   (when time-sig
